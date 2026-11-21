@@ -1,5 +1,7 @@
 # Retention Money Calculator
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Retention % on contract value -> amount retained and a release schedule (default 50% on completion + 50% after the defect-liability period — both editable). The % is contractual, not statutory. **Estimate only — verify with your CA / contract.**
 
 ## Run
